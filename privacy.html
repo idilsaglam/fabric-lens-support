@@ -15,7 +15,7 @@
   <main>
     <p class="eyebrow">Privacy</p>
     <h1>Fabric Lens Privacy Policy</h1>
-    <p class="meta">Effective July 16, 2026 · Applies to Fabric Lens 0.5.0</p>
+    <p class="meta">Effective July 17, 2026 · Applies to Fabric Lens 0.6.0</p>
     <p>Fabric Lens is a local-first Chrome extension that analyzes garment material and care information on supported Zara, H&amp;M, and Mango pages. Fabric Lens has no backend, account system, analytics, advertising network, or price-tracking service.</p>
 
     <h2>Information Fabric Lens processes</h2>
@@ -23,8 +23,8 @@
     <p>Fabric Lens does not read payment details, shopping-cart contents, passwords, form entries, precise location, contacts, or browsing on unsupported websites.</p>
 
     <h2>Storage and synchronization</h2>
-    <p>Saved, recent, and tracked product snapshots are stored in <code>chrome.storage.local</code> on the user's device. A snapshot can contain the normalized product URL, retailer, title, displayed price, image URL, composition, care text, expected wears, optional manual or purchase price, personal notes and tags, shopping status, optional purchase date, dated wear entries, and timestamps. Named shortlists are also stored locally.</p>
-    <p>The five material preference weights and the user's buy-bar threshold are stored in <code>chrome.storage.sync</code>. Chrome may synchronize these small preference settings between browsers when Chrome Sync is enabled. Fabric Lens does not operate or control Chrome Sync.</p>
+    <p>Saved, recent, and tracked product snapshots are stored in <code>chrome.storage.local</code> on the user's device. A snapshot can contain the normalized product URL, retailer, title, displayed price, image URL, composition, care text, expected wears, optional manual or purchase price, personal notes and tags, shopping status, optional purchase date, dated wear entries, and timestamps. Named shortlists are also stored locally. Wardrobe insights are calculated on the device from these records whenever the user opens the Insights view; they are not sent to Fabric Lens.</p>
+    <p>The five material preference weights, the user's buy-bar threshold, and optional personal fiber, synthetic-share, and care-tolerance rules are stored in <code>chrome.storage.sync</code>. Chrome may synchronize these small preference settings between browsers when Chrome Sync is enabled. Fabric Lens does not operate or control Chrome Sync.</p>
 
     <h2>Sharing and transmission</h2>
     <p>Fabric Lens does not transmit product snapshots, browsing information, preference settings, or usage events to a Fabric Lens server. Fabric Lens does not sell or share user data, use data for advertising, build user profiles, or use data for credit or lending decisions. The extension contains no analytics SDK and loads no remote executable code.</p>
@@ -32,13 +32,13 @@
     <p>When a user presses a Copy button, the requested analysis, comparison, or diagnostic report is placed on the clipboard. Extraction diagnostics contain only extension and retailer pipeline status by default. The current supported product URL is added only when the user explicitly selects the URL opt-in checkbox. Diagnostics never include saved library products, notes, wear history, or preferences. Opening the public support issue form is also a separate user-triggered action. Retailer-hosted product images remain referenced by their retailer URL; Fabric Lens does not store image bytes.</p>
 
     <h2>Retention and deletion</h2>
-    <p>Recent products are limited to 20, saved products to 100, and named shortlists to 20. Users can delete an individual product, clear Recent while preserving saved or tracked items, or delete all local product data from Preferences. Users can also export a JSON backup or CSV and restore a validated JSON backup. Removing Fabric Lens through Chrome deletes its local extension storage. Chrome Sync preferences can also be cleared through Chrome's sync controls.</p>
+    <p>Recent products are limited to 20, saved products to 100, and named shortlists to 20. Users can delete an individual product, clear Recent while preserving saved or tracked items, or delete all local product data from Preferences. Users can also export a JSON backup containing the local library, optional synchronized settings, and a derived insight snapshot; export an analysis-aware CSV; or restore a validated JSON backup. Removing Fabric Lens through Chrome deletes its local extension storage. Chrome Sync preferences can also be cleared through Chrome's sync controls.</p>
 
     <h2>Permissions</h2>
     <ul>
       <li><code>sidePanel</code> displays analysis beside the retailer page.</li>
       <li><code>tabs</code> detects navigation, clears stale results, refreshes extraction, opens a selected category product, and opens a user-requested support issue form.</li>
-      <li><code>storage</code> stores the local library, notes, tags, purchase and wear details, shortlists, onboarding state, and synchronized preference settings.</li>
+      <li><code>storage</code> stores the local library, notes, tags, purchase and wear details, shortlists, onboarding state, and synchronized score settings and optional personal rules.</li>
       <li><code>clipboardWrite</code> copies an analysis, comparison, or diagnostic report only after the user presses a Copy button.</li>
       <li>Retailer host access reads relevant product information only on supported Zara, H&amp;M, and <code>shop.mango.com</code> pages.</li>
     </ul>
