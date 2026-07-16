@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fabric Lens privacy policy." />
+  <title>Privacy Policy — Fabric Lens</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html">◉ Fabric Lens</a>
+    <nav aria-label="Main navigation"><a href="support.html">Support</a><a aria-current="page" href="privacy.html">Privacy</a></nav>
+  </header>
+  <main>
+    <p class="eyebrow">Privacy</p>
+    <h1>Fabric Lens Privacy Policy</h1>
+    <p class="meta">Effective July 16, 2026 · Applies to Fabric Lens 0.4.1</p>
+    <p>Fabric Lens is a local-first Chrome extension that analyzes garment material and care information on supported Zara, H&amp;M, and Mango pages. Fabric Lens has no backend, account system, analytics, advertising network, or price-tracking service.</p>
+
+    <h2>Information Fabric Lens processes</h2>
+    <p>On supported retailer pages, Fabric Lens may read the current page URL, retailer, product title, displayed price, product image URL, declared fiber composition, care instructions, structured product data, and product links shown on category pages. This website content and limited web-history information is used only to provide material analysis, care guidance, category quick picks, saving, comparison, and cost-per-wear features requested by the user.</p>
+    <p>Fabric Lens does not read payment details, shopping-cart contents, passwords, form entries, precise location, contacts, or browsing on unsupported websites.</p>
+
+    <h2>Storage and synchronization</h2>
+    <p>Saved and recent product snapshots are stored in <code>chrome.storage.local</code> on the user's device. A snapshot can contain the normalized product URL, retailer, title, displayed price, image URL, composition, care text, expected wears, optional manual price, and timestamps.</p>
+    <p>The five material preference weights and the user's buy-bar threshold are stored in <code>chrome.storage.sync</code>. Chrome may synchronize these small preference settings between browsers when Chrome Sync is enabled. Fabric Lens does not operate or control Chrome Sync.</p>
+
+    <h2>Sharing and transmission</h2>
+    <p>Fabric Lens does not transmit product snapshots, browsing information, preference settings, or usage events to a Fabric Lens server. Fabric Lens does not sell or share user data, use data for advertising, build user profiles, or use data for credit or lending decisions. The extension contains no analytics SDK and loads no remote executable code.</p>
+    <p>The use of information received from Google APIs will adhere to the Chrome Web Store User Data Policy, including the Limited Use requirements.</p>
+    <p>When a user presses a Copy button, the requested summary is placed on the clipboard. Fabric Lens does not choose where the user pastes it. Retailer-hosted product images remain referenced by their retailer URL; Fabric Lens does not store image bytes.</p>
+
+    <h2>Retention and deletion</h2>
+    <p>Recent products are limited to 20 and saved products are limited to 100. Users can unsave products in the Library. Removing Fabric Lens through Chrome deletes its local extension storage. Chrome Sync preferences can also be cleared through Chrome's sync controls.</p>
+
+    <h2>Permissions</h2>
+    <ul>
+      <li><code>sidePanel</code> displays analysis beside the retailer page.</li>
+      <li><code>tabs</code> detects navigation, clears stale results, refreshes extraction, and opens a selected category product.</li>
+      <li><code>storage</code> stores the local library, onboarding state, and synchronized preference settings.</li>
+      <li><code>clipboardWrite</code> copies a summary only after the user presses a Copy button.</li>
+      <li>Retailer host access reads relevant product information only on supported Zara, H&amp;M, and <code>shop.mango.com</code> pages.</li>
+    </ul>
+
+    <h2>Changes and contact</h2>
+    <p>Material policy changes will be reflected on this page and in the extension's release notes before distribution. For privacy or support questions, <a href="https://github.com/idilsaglam/fabric-lens-support/issues/new/choose">open a support issue</a>.</p>
+  </main>
+  <footer class="site-footer"><a href="index.html">Fabric Lens</a> · <a href="support.html">Support</a></footer>
+</body>
+</html>
