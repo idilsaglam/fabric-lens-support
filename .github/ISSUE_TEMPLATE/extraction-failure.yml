@@ -22,8 +22,7 @@ body:
     attributes:
       label: Product or category URL
       placeholder: https://...
-    validations:
-      required: true
+      description: Optional. Share only a supported retailer page you are comfortable making public.
   - type: input
     id: locale
     attributes:
@@ -35,7 +34,7 @@ body:
     id: version
     attributes:
       label: Fabric Lens version
-      placeholder: 0.4.1
+      placeholder: 0.5.0
     validations:
       required: true
   - type: textarea
