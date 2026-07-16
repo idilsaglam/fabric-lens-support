@@ -1,0 +1,61 @@
+name: Extraction failure
+description: Report a product or category page that Fabric Lens could not read correctly.
+title: "[Extraction]: "
+labels:
+  - extraction
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include account credentials, payment information, or other private data.
+  - type: dropdown
+    id: retailer
+    attributes:
+      label: Retailer
+      options:
+        - Zara
+        - H&M
+        - Mango
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Product or category URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: input
+    id: locale
+    attributes:
+      label: Country and page language
+      placeholder: France / French
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Fabric Lens version
+      placeholder: 0.4.1
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: What happened?
+      description: Include the side-panel message and whether the material section was closed or open.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Troubleshooting completed
+      options:
+        - label: I reloaded the extension and the retailer tab.
+          required: true
+        - label: I confirmed the retailer publishes material percentages for this exact variant.

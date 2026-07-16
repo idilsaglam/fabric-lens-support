@@ -1,0 +1,39 @@
+name: General bug
+description: Report a Fabric Lens problem that is not a retailer extraction failure.
+title: "[Bug]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: Please do not include account credentials, payment information, or other private data.
+  - type: input
+    id: version
+    attributes:
+      label: Fabric Lens version
+      placeholder: 0.4.1
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Problem description
+      description: Explain what happened and the steps that reproduce it.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: dropdown
+    id: theme
+    attributes:
+      label: Chrome theme
+      options:
+        - Light
+        - Dark
+        - Both / not relevant
+    validations:
+      required: true
