@@ -55,6 +55,17 @@ p, li { max-width: 70ch; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 24px; }
 .card { padding: 22px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; }
 .card p { margin-bottom: 0; color: var(--muted); }
+.offer { display: grid; grid-template-columns: 1.3fr .7fr; gap: 18px; margin-top: 24px; }
+.offer > div { padding: 24px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; }
+.offer h3 { margin-top: 0; font-family: Georgia, "Times New Roman", serif; font-size: 1.4rem; }
+.offer strong { font-family: Georgia, "Times New Roman", serif; font-size: 2rem; }
+.audit-layout { display: grid; grid-template-columns: .8fr 1.2fr; gap: 18px; align-items: start; }
+.audit-summary, .audit-form { padding: clamp(24px, 5vw, 42px); background: var(--surface); border: 1px solid var(--border); border-radius: 24px; }
+.audit-form { display: grid; gap: 16px; }
+.audit-form label { display: grid; gap: 6px; font-weight: 700; }
+.audit-form input, .audit-form textarea, .audit-form select { width: 100%; padding: 11px 12px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font: inherit; }
+.audit-form small, .form-status { color: var(--muted); font-weight: 400; }
+.audit-form .button { cursor: pointer; }
 .meta, .note { color: var(--muted); }
 .note { padding: 16px 18px; border-left: 4px solid var(--text); background: var(--surface); }
 code { padding: 0.1rem 0.3rem; border-radius: 0.3rem; background: color-mix(in srgb, currentColor 8%, transparent); }
@@ -63,7 +74,7 @@ code { padding: 0.1rem 0.3rem; border-radius: 0.3rem; background: color-mix(in s
 @media (max-width: 620px) {
   .site-header { align-items: flex-start; flex-direction: column; }
   main { padding-top: 24px; }
-  .grid { grid-template-columns: 1fr; }
+  .grid, .offer, .audit-layout { grid-template-columns: 1fr; }
 }
 
 @media (prefers-color-scheme: dark) {
